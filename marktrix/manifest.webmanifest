@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Matrix Viewer",
-  "short_name": "Matrix Viewer",
-  "description": "A local-first viewer for source-neutral Matrix packages.",
+  "name": "Marktrix",
+  "short_name": "Marktrix",
+  "description": "Explore Markdown collections in a local-first city.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
