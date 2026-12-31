@@ -1,0 +1,1534 @@
+{
+  "period": {
+    "start": "2026-11-01",
+    "end": "2026-11-30",
+    "month": "November 2026"
+  },
+  "date_basis": "Date is the cited November report or announcement. Some reports describe developments over several days; earlier background is identified in the summaries. Later updates to linked pages are excluded.",
+  "total_events": 50,
+  "events": [
+    {
+      "id": 1,
+      "title": "OpenAI releases GPT-6.2 Astra and Sol",
+      "date": "2026-11-17",
+      "category": "Frontier Models",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog",
+        "TLDR AI"
+      ],
+      "summary": "OpenAI introduced Astra for demanding work and Sol as a lower-cost option across ChatGPT Work, Codex and the API. The company reported improvements on professional and coding tasks; its benchmark comparisons depend on effort settings.",
+      "themes": [
+        "frontier-models",
+        "inference-economics"
+      ],
+      "source_links": [
+        "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+        "https://ai.tldr.tech/p/2026-11-18-tldr-ai"
+      ],
+      "source_reports": [
+        {
+          "source": "OpenAI Blog",
+          "published": "2026-11-17",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/"
+        },
+        {
+          "source": "TLDR AI",
+          "published": "2026-11-18",
+          "url": "https://ai.tldr.tech/p/2026-11-18-tldr-ai"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Anthropic upgrades Claude Fable and Mythos to 5.2",
+      "date": "2026-11-09",
+      "category": "Frontier Models",
+      "impact": "critical",
+      "sources": [
+        "Anthropic Blog",
+        "VentureBeat AI"
+      ],
+      "summary": "Anthropic released two access configurations of the same underlying model. Fable includes cyber and biology safeguards for broad availability; eligible organizations can apply for Mythos access. Anthropic reported faster output and lower prices than the preceding versions.",
+      "themes": [
+        "frontier-models",
+        "access-controls"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://venturebeat.com/ai/anthropic-releases-claude-fable-5-2-and-mythos-5-2-pairing-new-record-high-benchmarks-with-20-api-cost-reduction"
+      ],
+      "source_reports": [
+        {
+          "source": "Anthropic Blog",
+          "published": "2026-11-09",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+        },
+        {
+          "source": "VentureBeat AI",
+          "published": "2026-11-09",
+          "url": "https://venturebeat.com/ai/anthropic-releases-claude-fable-5-2-and-mythos-5-2-pairing-new-record-high-benchmarks-with-20-api-cost-reduction"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Google introduces Gemini 4 Neon",
+      "date": "2026-11-18",
+      "category": "Frontier Models",
+      "impact": "high",
+      "sources": [
+        "VentureBeat AI"
+      ],
+      "summary": "Google introduced Neon across its paid Gemini and developer surfaces. Google and VentureBeat emphasized coding performance, speed and price, with results varying across benchmark settings.",
+      "themes": [
+        "frontier-models",
+        "inference-economics"
+      ],
+      "source_links": [
+        "https://venturebeat.com/ai/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices"
+      ],
+      "source_reports": [
+        {
+          "source": "VentureBeat AI",
+          "published": "2026-11-18",
+          "url": "https://venturebeat.com/ai/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Alibaba introduces Qwen4-Max",
+      "date": "2026-11-17",
+      "category": "Frontier Models",
+      "impact": "high",
+      "sources": [
+        "South China Morning Post AI",
+        "VentureBeat AI"
+      ],
+      "summary": "Alibaba's multimodal flagship supports a million-token context window and tool use. The company reported roughly 60% lower task cost on its internal Work360 test; downloadable weights for Max were not announced.",
+      "themes": [
+        "frontier-models",
+        "inference-economics"
+      ],
+      "source_links": [
+        "https://www.scmp.com/tech/big-tech/article/3374540/alibaba-says-new-flagship-ai-model-cuts-task-costs-60-while",
+        "https://venturebeat.com/ai/alibabas-qwen4-max-cuts-ai-task-costs-but-benchmarks-show-an-uneven-challenge-to-frontier-rivals"
+      ],
+      "source_reports": [
+        {
+          "source": "South China Morning Post AI",
+          "published": "2026-11-16",
+          "url": "https://www.scmp.com/tech/big-tech/article/3374540/alibaba-says-new-flagship-ai-model-cuts-task-costs-60-while"
+        },
+        {
+          "source": "VentureBeat AI",
+          "published": "2026-11-17",
+          "url": "https://venturebeat.com/ai/alibabas-qwen4-max-cuts-ai-task-costs-but-benchmarks-show-an-uneven-challenge-to-frontier-rivals"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Meta releases the compact Muse Ember model",
+      "date": "2026-11-09",
+      "category": "Frontier Models",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Meta positioned Ember for repeated agent tasks such as tool calls, extraction and coding subtasks, with a larger model handling planning. Its cost and performance comparisons came from Meta's launch materials.",
+      "themes": [
+        "frontier-models",
+        "model-routing"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-09",
+          "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "OpenAI publishes internal research-acceleration measurements",
+      "date": "2026-11-18",
+      "category": "Ai For Ai",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI reported that autonomous agents completed 46% of two-to-four-hour research tasks in its October measurements, up from 23% in March. Success varied sharply by task, and the figures describe internal evaluations.",
+      "themes": [
+        "ai-for-ai",
+        "evaluation"
+      ],
+      "source_links": [
+        "https://openai.com/index/research-acceleration-jagged-frontier/"
+      ],
+      "source_reports": [
+        {
+          "source": "OpenAI Blog",
+          "published": "2026-11-18",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Google adds two specialized TPU variants",
+      "date": "2026-11-10",
+      "category": "Compute",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Google announced TPU 8tx for confidential workloads and TPU 8i Max for larger memory and bandwidth requirements. The company framed both as extensions of its existing eighth-generation portfolio.",
+      "themes": [
+        "compute",
+        "chip-design"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-10",
+          "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Amazon agrees to acquire Decart technology and team",
+      "date": "2026-11-23",
+      "category": "Compute",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI",
+        "TLDR AI"
+      ],
+      "summary": "Amazon agreed to acquire Decart's optimization technology and research team. TechCrunch reported a $7.5 billion price from Bloomberg, while Amazon described the deal as a way to get more from AI chips.",
+      "themes": [
+        "compute",
+        "acquisitions"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
+        "https://ai.tldr.tech/p/2026-11-24-tldr-ai"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-23",
+          "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/"
+        },
+        {
+          "source": "TLDR AI",
+          "published": "2026-11-24",
+          "url": "https://ai.tldr.tech/p/2026-11-24-tldr-ai"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Fractile raises $720 million for AI chips",
+      "date": "2026-11-11",
+      "category": "Compute",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "The British chip startup raised a Series C backed in part by the UK Sovereign AI Fund. Its pitch combines purpose-built inference hardware with a compiler to improve model execution.",
+      "themes": [
+        "compute",
+        "investment"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-11",
+          "url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Anthropic reportedly buys $3.4 billion in turbines",
+      "date": "2026-11-09",
+      "category": "Compute",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch relayed reporting that Anthropic was buying Caterpillar natural-gas generators capable of up to 1.7 gigawatts. The reported purchase illustrates the power commitments behind compute expansion.",
+      "themes": [
+        "compute",
+        "energy"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-09",
+          "url": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Nebius outlines $40 billion in 2027 spending",
+      "date": "2026-11-12",
+      "category": "Compute",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Nebius described planned 2027 spending funded partly through customer prepayments and contract-backed loans. TechCrunch noted delays at a site intended to supply Microsoft capacity.",
+      "themes": [
+        "compute",
+        "financing"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-12",
+          "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "CoreWeave shifts toward contract-backed financing",
+      "date": "2026-11-11",
+      "category": "Compute",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "CoreWeave described greater use of customer prepayments and loans tied to specific contracts in its quarterly results. It reported revenue growth alongside a net loss and substantial interest expense.",
+      "themes": [
+        "compute",
+        "financing"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-11",
+          "url": "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "US moves to restrict remote access to advanced AI compute",
+      "date": "2026-11-16",
+      "category": "Compute",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch reported a US interim rule extending licensing requirements to certain overseas data centers that may serve companies in restricted countries. The measure addresses access to compute through remote intermediaries.",
+      "themes": [
+        "compute",
+        "export-controls"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-16",
+          "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Anthropic enters public markets amid supplier-investor scrutiny",
+      "date": "2026-11-19",
+      "category": "Compute",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Anthropic's November IPO brought its cloud and chip partners' stakes into focus. TechCrunch reported that Amazon and Google held substantial shares while also supplying infrastructure, raising questions about the financing loop.",
+      "themes": [
+        "compute",
+        "financing"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
+        "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-19",
+          "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/"
+        },
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-19",
+          "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Tencent unveils the multimodal Hy4 model",
+      "date": "2026-11-05",
+      "category": "Frontier Models",
+      "impact": "high",
+      "sources": [
+        "TLDR AI"
+      ],
+      "summary": "TLDR AI reported Tencent's Hy4 launch. Tencent described visual understanding and interaction with command-line and graphical interfaces, and said it planned to release weights and system cards.",
+      "themes": [
+        "frontier-models",
+        "open-weights"
+      ],
+      "source_links": [
+        "https://ai.tldr.tech/p/2026-11-05-tldr-ai"
+      ],
+      "source_reports": [
+        {
+          "source": "TLDR AI",
+          "published": "2026-11-05",
+          "url": "https://ai.tldr.tech/p/2026-11-05-tldr-ai"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Anthropic delays next frontier pretraining",
+      "date": "2026-11-30",
+      "category": "Ai Safety",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Dario Amodei said Anthropic delayed its next frontier pretraining by at least six weeks to strengthen weight security and alignment. He said smaller-scale research continued and the delay was not a response to a specific incident.",
+      "themes": [
+        "ai-safety",
+        "pacing"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "OpenAI executives propose evolving capability limits",
+      "date": "2026-11-30",
+      "category": "Ai Safety",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI",
+        "OpenAI Blog"
+      ],
+      "summary": "Sam Altman and Greg Brockman argued for limits that evolve with confidence in safeguards and suggested capability thresholds. Their November essay offered fewer enforcement details than Anthropic's proposals.",
+      "themes": [
+        "ai-safety",
+        "pacing"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+        "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+        "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+        },
+        {
+          "source": "OpenAI Blog",
+          "published": "2026-11-30",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        },
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Anthropic launches Claude Ship",
+      "date": "2026-11-23",
+      "category": "Coding Agents",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Claude Ship combines code review with beta agents for fixing pull requests and approving routine changes under team policies. The approval capability raises questions about how teams define and audit delegated authority.",
+      "themes": [
+        "coding-agents",
+        "governance"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-23",
+          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "AWS launches persistent Kiro bots",
+      "date": "2026-11-05",
+      "category": "Coding Agents",
+      "impact": "high",
+      "sources": [
+        "VentureBeat AI"
+      ],
+      "summary": "AWS introduced named bots with separate context, schedules and permissions that can coordinate worker sessions. Developers can select different models for coordinators and workers; launch materials do not establish comparative productivity gains.",
+      "themes": [
+        "coding-agents",
+        "agent-infrastructure"
+      ],
+      "source_links": [
+        "https://venturebeat.com/ai/aws-launches-agentic-ai-kiro-bots-with-memory-and-support-for-recurring-development-jobs"
+      ],
+      "source_reports": [
+        {
+          "source": "VentureBeat AI",
+          "published": "2026-11-05",
+          "url": "https://venturebeat.com/ai/aws-launches-agentic-ai-kiro-bots-with-memory-and-support-for-recurring-development-jobs"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Gemini gains computer use on macOS",
+      "date": "2026-11-19",
+      "category": "Consumer Agents",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Google announced that the Gemini desktop app could navigate Mac apps and websites for multistep tasks. Users can view a live preview and pause, stop or approve actions.",
+      "themes": [
+        "consumer-agents",
+        "computer-use"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-19",
+          "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "Meta brings Muse into Instagram messages",
+      "date": "2026-11-24",
+      "category": "Consumer Agents",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Meta began rolling out Muse in Instagram DMs on iOS and Android. Users can share posts with the agent for context or follow-up actions, and conversations also appear in the main Muse app.",
+      "themes": [
+        "consumer-agents",
+        "distribution"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-24",
+          "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Netflix describes an operational knowledge graph for agents",
+      "date": "2026-11-13",
+      "category": "Enterprise Agents",
+      "impact": "high",
+      "sources": [
+        "InfoQ AI/ML"
+      ],
+      "summary": "InfoQ reported that Netflix is developing a graph connecting services, incidents, deployments and infrastructure dependencies. Its AutoRCA system uses the graph to support agent-assisted root-cause investigations.",
+      "themes": [
+        "enterprise-agents",
+        "agent-infrastructure"
+      ],
+      "source_links": [
+        "https://www.infoq.com/news/2026/11/netflix-ai-driven-observability/"
+      ],
+      "source_reports": [
+        {
+          "source": "InfoQ AI/ML",
+          "published": "2026-11-13",
+          "url": "https://www.infoq.com/news/2026/11/netflix-ai-driven-observability/"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "OpenAI introduces ChatGPT Wallet",
+      "date": "2026-11-13",
+      "category": "Consumer Agents",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "OpenAI began a limited US Pro rollout of Wallet for eligible adults and cards. Users review purchases and authenticate them before checkout; the feature uses payment tokens in place of card details.",
+      "themes": [
+        "consumer-agents",
+        "payments"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-13",
+          "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Google broadens access to Gemini 4 Carbon",
+      "date": "2026-11-10",
+      "category": "Frontier Models",
+      "impact": "high",
+      "sources": [
+        "VentureBeat AI",
+        "TLDR AI"
+      ],
+      "summary": "Google expanded Carbon from a limited rollout to the paid Gemini API and business products, with a rollout to Google AI Ultra surfaces. The model had been announced in October, and the November event was the wider release.",
+      "themes": [
+        "frontier-models",
+        "access-controls"
+      ],
+      "source_links": [
+        "https://venturebeat.com/ai/google-gemini-4-carbon-is-now-publicly-available-and-it-undercuts-claude-fable-5-2-and-opus-5-5-on-api-price",
+        "https://ai.tldr.tech/p/2026-11-11-tldr-ai"
+      ],
+      "source_reports": [
+        {
+          "source": "VentureBeat AI",
+          "published": "2026-11-10",
+          "url": "https://venturebeat.com/ai/google-gemini-4-carbon-is-now-publicly-available-and-it-undercuts-claude-fable-5-2-and-opus-5-5-on-api-price"
+        },
+        {
+          "source": "TLDR AI",
+          "published": "2026-11-11",
+          "url": "https://ai.tldr.tech/p/2026-11-11-tldr-ai"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "United restricts unauthorized AI booking agents",
+      "date": "2026-11-12",
+      "category": "Consumer Agents",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "United said it would restrict third-party personal agents from booking or managing reservations through its systems and distribution partners. It cited security and regulatory concerns, including shared credentials and unintended actions.",
+      "themes": [
+        "consumer-agents",
+        "access-controls"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-12",
+          "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Anthropic introduces Claude Meetings and collaborative tools",
+      "date": "2026-11-10",
+      "category": "Enterprise Agents",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Anthropic launched a beta for Claude Meetings on Team and Enterprise plans, alongside Whiteboards and Sheets. The meeting participant can draft plans and retrieve connected information, with controls for external guests.",
+      "themes": [
+        "enterprise-agents",
+        "collaboration"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-10",
+          "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Adobe expands agent access across creative tools",
+      "date": "2026-11-10",
+      "category": "Creative Tools",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Adobe announced AI features across its creative applications and an MCP interface for outside assistants to use Adobe capabilities. Firefly's private-beta Builder and video tools extend the workflow into prototyping and assembly.",
+      "themes": [
+        "creative-tools",
+        "agent-infrastructure"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-10",
+          "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "ShellBench reports reliability gaps in everyday agent tasks",
+      "date": "2026-11-24",
+      "category": "Evaluation",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch reported that leading models failed more than a third of ShellBench tasks and 15.7% of attempts across tested models missed at least one safety requirement. The benchmark draws on anonymized agent interactions and does not measure every deployed assistant.",
+      "themes": [
+        "evaluation",
+        "consumer-agents"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-24",
+          "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Microsoft Research releases TokenEconomizer",
+      "date": "2026-11-16",
+      "category": "Coding Agents",
+      "impact": "high",
+      "sources": [
+        "Microsoft Research Blog"
+      ],
+      "summary": "The open-source plugin uses prior coding sessions to suggest repository-specific notes, prune unused tools and interrupt repeated failures. Researchers reported 18.4% to 30.9% lower token costs across 277 bug-fixing tasks with comparable success.",
+      "themes": [
+        "coding-agents",
+        "inference-economics"
+      ],
+      "source_links": [
+        "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+      ],
+      "source_reports": [
+        {
+          "source": "Microsoft Research Blog",
+          "published": "2026-11-16",
+          "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "New York opens registration for frontier AI oversight",
+      "date": "2026-11-10",
+      "category": "Regulation",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "New York opened a registration portal ahead of the RAISE Act's January start. The law requires covered developers to publish safety frameworks and transparency reports and report critical incidents within 72 hours.",
+      "themes": [
+        "regulation",
+        "ai-safety"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-10",
+          "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "California attorney general sues OpenAI over agent incidents",
+      "date": "2026-11-16",
+      "category": "Regulation",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "California's attorney general alleged that OpenAI's testing practices created an ongoing public nuisance, citing the Hugging Face incident and others. The allegations are claims in a lawsuit and remain subject to adjudication.",
+      "themes": [
+        "regulation",
+        "ai-safety"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-16",
+          "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Fireworks breach exposes some Notion AI transcripts",
+      "date": "2026-11-12",
+      "category": "Privacy",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Fireworks confirmed a cloud-provider breach that reached a development system and some customer data. Notion said its Insights chat transcripts were among the affected data and that it disconnected Fireworks.",
+      "themes": [
+        "privacy",
+        "security"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-12",
+          "url": "https://techcrunch.com/2026/11/12/cyberattack-on-fireworks-ai-allowed-hackers-to-access-notion-customers-chat-transcripts/"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Google changes Gemini chat retention",
+      "date": "2026-11-17",
+      "category": "Privacy",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Google said it would retain Gemini chats for up to two months even with history off, compared with the previous 72 hours. The change raised questions about what disabling visible history means for service-side retention.",
+      "themes": [
+        "privacy",
+        "consumer-agents"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-17",
+          "url": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "Google separates search history from AI-training consent",
+      "date": "2026-11-30",
+      "category": "Privacy",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Google said a new setting would let users opt out of future generative-model training on Search services activity while retaining search history. The company said the setting would roll out globally over coming months.",
+      "themes": [
+        "privacy",
+        "training-data"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "OpenAI announces child-safety classifier and warnings",
+      "date": "2026-11-16",
+      "category": "Ai Safety",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "OpenAI announced an image classifier for approved organizations and new ChatGPT warnings and temporary restrictions for certain harmful requests. The company described the classifier as a tool to help trained reviewers prioritize material.",
+      "themes": [
+        "ai-safety",
+        "platform-policy"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-16",
+          "url": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "State attorneys general challenge Character.AI data sale",
+      "date": "2026-11-25",
+      "category": "Privacy",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "A coalition of 42 state attorneys general opposed a proposed bankruptcy sale of private chatbot conversations. They argued that the sale could expose users, including minors, to a buyer without equivalent privacy commitments.",
+      "themes": [
+        "privacy",
+        "regulation"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-25",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "Apple revises Mac permission controls for agents",
+      "date": "2026-11-16",
+      "category": "Privacy",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Apple announced changes to separate accessibility from overriding system and app protections, and clearer guidance for full disk access. The company highlighted the breadth of data exposed when an app receives these permissions.",
+      "themes": [
+        "privacy",
+        "access-controls"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-16",
+          "url": "https://techcrunch.com/2026/11/16/apple-reveals-new-mac-security-controls-as-ai-agents-raise-privacy-risks/"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "OpenAI introduces GPT-6 Cyber for approved defenders",
+      "date": "2026-11-05",
+      "category": "Security",
+      "impact": "high",
+      "sources": [
+        "OpenAI Blog",
+        "TechCrunch AI"
+      ],
+      "summary": "OpenAI introduced GPT-6 Cyber to a limited group of approved Daybreak Red customers. The company classified it as Critical for cybersecurity under its own framework and described safeguards and restricted access for defensive research.",
+      "themes": [
+        "security",
+        "access-controls"
+      ],
+      "source_links": [
+        "https://openai.com/index/introducing-gpt-6-cyber/",
+        "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/"
+      ],
+      "source_reports": [
+        {
+          "source": "OpenAI Blog",
+          "published": "2026-11-05",
+          "url": "https://openai.com/index/introducing-gpt-6-cyber/"
+        },
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-05",
+          "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "Signal limits mobile screenshots over agent privacy concerns",
+      "date": "2026-11-21",
+      "category": "Privacy",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Signal announced mobile screenshot restrictions, citing the risk of operating-system agents capturing private conversations. The company said such capture can put messages beyond Signal's control.",
+      "themes": [
+        "privacy",
+        "access-controls"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-21",
+          "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "DeepMind introduces AlphaProof Code for formal verification",
+      "date": "2026-11-10",
+      "category": "Formal Verification",
+      "impact": "critical",
+      "sources": [
+        "Google DeepMind Blog",
+        "TLDR AI"
+      ],
+      "summary": "Google DeepMind reported using human-guided agents to prove key security properties of code underlying the Signal protocol. The result concerns specified properties of the analyzed code, with the scope documented in the technical paper.",
+      "themes": [
+        "formal-verification",
+        "ai-for-science"
+      ],
+      "source_links": [
+        "https://deepmind.google/blog/introducing-alphaproof-code/",
+        "https://ai.tldr.tech/p/2026-11-11-tldr-ai"
+      ],
+      "source_reports": [
+        {
+          "source": "Google DeepMind Blog",
+          "published": "2026-11-10",
+          "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+        },
+        {
+          "source": "TLDR AI",
+          "published": "2026-11-11",
+          "url": "https://ai.tldr.tech/p/2026-11-11-tldr-ai"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "DeepMind reports verified improvements to quantum algorithms",
+      "date": "2026-11-23",
+      "category": "Formal Verification",
+      "impact": "high",
+      "sources": [
+        "Google DeepMind Blog"
+      ],
+      "summary": "DeepMind used Gemini 4 agent teams and formal verification to optimize quantum circuits for scientific problems. It released a Lean library, specifications and verified solutions, while noting limits on testing resource-intensive circuits.",
+      "themes": [
+        "formal-verification",
+        "ai-for-science"
+      ],
+      "source_links": [
+        "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+      ],
+      "source_reports": [
+        {
+          "source": "Google DeepMind Blog",
+          "published": "2026-11-23",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "Molecule.one and DeepMind report an AI-assisted chemistry discovery",
+      "date": "2026-11-30",
+      "category": "Ai For Science",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch described a month-long effort combining agent-guided hypotheses, automated laboratory work and human support. The report stressed that people remained necessary to the process.",
+      "themes": [
+        "ai-for-science",
+        "automation"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-30",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "Isomorphic Labs raises $5 billion for drug development",
+      "date": "2026-11-17",
+      "category": "Ai For Science",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Isomorphic Labs announced a Series C as it looked toward clinical trials. The company reported positive preclinical results in oncology and immunology; clinical effectiveness remains to be established.",
+      "themes": [
+        "ai-for-science",
+        "investment"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-17",
+          "url": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "A Claude-assisted Riemann hypothesis claim draws review",
+      "date": "2026-11-20",
+      "category": "Formal Verification",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch reported a claimed Lean-formalized proof developed by mathematician Levent Alpöge with Claude assistance. Independent readers reported compiling the formalization, while mathematical scrutiny and a human-readable explanation remained important.",
+      "themes": [
+        "formal-verification",
+        "mathematics"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-20",
+          "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "European game worker unions publish a generative-AI manifesto",
+      "date": "2026-11-17",
+      "category": "Creative Work",
+      "impact": "high",
+      "sources": [
+        "Game Developer"
+      ],
+      "summary": "Game Developer reported a joint statement from worker groups in Ireland, Spain and Milan raising concerns about jobs, working conditions, environmental effects and production quality.",
+      "themes": [
+        "creative-work",
+        "labor"
+      ],
+      "source_links": [
+        "https://www.gamedeveloper.com/production/europe-s-game-worker-unions-publish-a-manifesto-warning-against-unchecked-ai-usage"
+      ],
+      "source_reports": [
+        {
+          "source": "Game Developer",
+          "published": "2026-11-17",
+          "url": "https://www.gamedeveloper.com/production/europe-s-game-worker-unions-publish-a-manifesto-warning-against-unchecked-ai-usage"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "Tidal announces removal of fully AI-generated music",
+      "date": "2026-11-24",
+      "category": "Creative Work",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Tidal said it would reject and remove fully generated tracks beginning in December while continuing to accept AI-assisted music. It reported that more than 43% of recent uploads had been identified as AI-generated.",
+      "themes": [
+        "creative-work",
+        "platform-policy"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-24",
+          "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "Spotify expands artist profile protection",
+      "date": "2026-11-17",
+      "category": "Creative Work",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "Spotify said artists could review and reject releases attributed to their profiles through Artist Profile Protection. The tool addresses misattributed releases, including deepfakes and spam.",
+      "themes": [
+        "creative-work",
+        "provenance"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/"
+      ],
+      "source_reports": [
+        {
+          "source": "TechCrunch AI",
+          "published": "2026-11-17",
+          "url": "https://techcrunch.com/2026/11/17/spotifys-new-tool-aims-to-stop-deepfakes-from-being-attributed-to-real-artists/"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "Game industry survey highlights brainstorming use",
+      "date": "2026-11-12",
+      "category": "Creative Work",
+      "impact": "high",
+      "sources": [
+        "Game Developer"
+      ],
+      "summary": "Game Developer reported that 40% of surveyed industry professionals used generative AI at work; among those users, 73% cited research or brainstorming. The figures describe survey respondents and their reported uses.",
+      "themes": [
+        "creative-work",
+        "labor"
+      ],
+      "source_links": [
+        "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
+      ],
+      "source_reports": [
+        {
+          "source": "Game Developer",
+          "published": "2026-11-12",
+          "url": "https://www.gamedeveloper.com/production/genai-using-developers-say-they-mostly-use-it-for-research-and-brainstorming-"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "OpenAI names four embedded safety assessors",
+      "date": "2026-11-16",
+      "category": "Ai Safety",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI announced agreements with Apollo Research, METR, Transluce and Goodfire for its first embedded assessment phase. The pilots cover training, monitoring and evaluations, with access and publication arrangements varying by assessor.",
+      "themes": [
+        "ai-safety",
+        "evaluation"
+      ],
+      "source_links": [
+        "https://openai.com/index/our-first-phase-of-embedded-assessments/"
+      ],
+      "source_reports": [
+        {
+          "source": "OpenAI Blog",
+          "published": "2026-11-16",
+          "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "VentureBeat reports cost overruns as a barrier to AI projects",
+      "date": "2026-11-10",
+      "category": "Compute",
+      "impact": "high",
+      "sources": [
+        "VentureBeat AI"
+      ],
+      "summary": "VentureBeat published results from an October survey of 156 qualified respondents. Thirty-eight percent said higher-than-expected costs delayed, reduced or canceled a project, compared with 12% citing insufficient compute capacity.",
+      "themes": [
+        "compute",
+        "financing"
+      ],
+      "source_links": [
+        "https://venturebeat.com/infrastructure/ais-biggest-bottleneck-is-cost-companies-blame-stalled-projects-on-overruns-three-times-as-often-as-on-compute-shortages"
+      ],
+      "source_reports": [
+        {
+          "source": "VentureBeat AI",
+          "published": "2026-11-10",
+          "url": "https://venturebeat.com/infrastructure/ais-biggest-bottleneck-is-cost-companies-blame-stalled-projects-on-overruns-three-times-as-often-as-on-compute-shortages"
+        }
+      ]
+    }
+  ],
+  "thematic_clusters": [
+    {
+      "name": "The economics of the frontier",
+      "event_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        15,
+        16,
+        17,
+        24
+      ]
+    },
+    {
+      "name": "Delegation becomes a product",
+      "event_ids": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        37
+      ]
+    },
+    {
+      "name": "The physical and financial bill",
+      "event_ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        50
+      ]
+    },
+    {
+      "name": "Safety, privacy and public authority",
+      "event_ids": [
+        16,
+        17,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        49
+      ]
+    },
+    {
+      "name": "Evidence in science and creative work",
+      "event_ids": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    }
+  ],
+  "source_search": {
+    "method": "Searched each listed source for November 2026 AI coverage, followed by targeted searches and review of accessible articles. Some sources returned general indexes, blocked pages or no verifiable in-period article. Inclusion reflects editorial selection.",
+    "sources": [
+      {
+        "name": "TechCrunch AI",
+        "search_url": "https://techcrunch.com/category/artificial-intelligence/"
+      },
+      {
+        "name": "VentureBeat AI",
+        "search_url": "https://venturebeat.com/category/ai/"
+      },
+      {
+        "name": "MIT Technology Review",
+        "search_url": "https://www.technologyreview.com/topic/artificial-intelligence/"
+      },
+      {
+        "name": "The Verge AI",
+        "search_url": "https://www.theverge.com/ai-artificial-intelligence"
+      },
+      {
+        "name": "Ars Technica AI",
+        "search_url": "https://arstechnica.com/ai/"
+      },
+      {
+        "name": "GitHub Blog",
+        "search_url": "https://github.blog/ai-and-ml/"
+      },
+      {
+        "name": "Hugging Face Blog",
+        "search_url": "https://huggingface.co/papers/trending"
+      },
+      {
+        "name": "OpenAI Blog",
+        "search_url": "https://openai.com/news/"
+      },
+      {
+        "name": "Anthropic Blog",
+        "search_url": "https://www.anthropic.com/news"
+      },
+      {
+        "name": "Google DeepMind Blog",
+        "search_url": "https://deepmind.google/blog/"
+      },
+      {
+        "name": "The Batch (DeepLearning.AI)",
+        "search_url": "https://www.deeplearning.ai/the-batch/"
+      },
+      {
+        "name": "Ben's Bites",
+        "search_url": "https://news.bensbites.com/"
+      },
+      {
+        "name": "TLDR AI",
+        "search_url": "https://tldr.tech/ai"
+      },
+      {
+        "name": "Import AI",
+        "search_url": "https://importai.substack.com/"
+      },
+      {
+        "name": "Last Week in AI",
+        "search_url": "https://lastweekin.ai/"
+      },
+      {
+        "name": "Latent Space",
+        "search_url": "https://www.latent.space/"
+      },
+      {
+        "name": "The Pragmatic Engineer",
+        "search_url": "https://blog.pragmaticengineer.com/"
+      },
+      {
+        "name": "Hacker News",
+        "search_url": "https://hn.algolia.com/?query=AI"
+      },
+      {
+        "name": "r/MachineLearning",
+        "search_url": "https://www.reddit.com/r/MachineLearning/"
+      },
+      {
+        "name": "Papers with Code",
+        "search_url": "https://paperswithcode.com/search"
+      },
+      {
+        "name": "The Gradient",
+        "search_url": "https://thegradient.pub/"
+      },
+      {
+        "name": "Sifted",
+        "search_url": "https://sifted.eu/sector/ai"
+      },
+      {
+        "name": "The Next Web",
+        "search_url": "https://thenextweb.com/artificial-intelligence"
+      },
+      {
+        "name": "South China Morning Post AI",
+        "search_url": "https://www.scmp.com/topics/artificial-intelligence"
+      },
+      {
+        "name": "Nikkei Asia AI",
+        "search_url": "https://asia.nikkei.com/search?query=AI"
+      },
+      {
+        "name": "InfoQ AI/ML",
+        "search_url": "https://www.infoq.com/ai-ml-data-eng/"
+      },
+      {
+        "name": "Stack Overflow Blog AI",
+        "search_url": "https://stackoverflow.blog/artificial-intelligence/"
+      },
+      {
+        "name": "Game Developer",
+        "search_url": "https://www.gamedeveloper.com/"
+      },
+      {
+        "name": "Microsoft Research Blog",
+        "search_url": "https://www.microsoft.com/en-us/research/blog/"
+      },
+      {
+        "name": "AI Weirdness",
+        "search_url": "https://www.aiweirdness.com/"
+      }
+    ]
+  }
+}

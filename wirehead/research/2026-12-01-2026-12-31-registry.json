@@ -1,0 +1,1172 @@
+{
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "month": "December 2026"
+  },
+  "generated_at": "2026-12-30",
+  "coverage_through": "2026-12-30",
+  "total_events": 50,
+  "events": [
+    {
+      "id": 1,
+      "title": "Amazon introduces open-weight Ergo",
+      "date": "2026-12-01",
+      "category": "Open model",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "Amazon"
+      ],
+      "summary": "Amazon introduced Ergo, an open-weight reasoning model aimed at enterprise agents and software development. The company emphasized inference speed, customization and deployment choice. Model performance comparisons in the announcement are Amazon's own.",
+      "themes": [
+        "open-weights",
+        "inference",
+        "enterprise"
+      ],
+      "source_links": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://ai.tldr.tech/p/2026-12-02-tldr-ai"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 2,
+      "title": "AWS announces Trainium3SR inference hardware",
+      "date": "2026-12-01",
+      "category": "Compute",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "Amazon"
+      ],
+      "summary": "AWS announced Trainium3SR, pairing Trainium3 with an SRAM-based component to accelerate token generation, and outlined other chip updates. The design targets the memory movement bottleneck in inference.",
+      "themes": [
+        "chips",
+        "inference",
+        "infrastructure"
+      ],
+      "source_links": [
+        "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+        "https://ai.tldr.tech/p/2026-12-02-tldr-ai"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 3,
+      "title": "Google introduces CellGemma for cellular response prediction",
+      "date": "2026-12-01",
+      "category": "AI for science",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "Google DeepMind Blog"
+      ],
+      "summary": "Google introduced CellGemma to predict cellular responses to candidate treatments. Google and academic collaborators reported laboratory validation of candidates that sensitized resistant tumor cells to CAR T treatment. This is a preclinical result.",
+      "themes": [
+        "biology",
+        "validation",
+        "open-weights"
+      ],
+      "source_links": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+        "https://ai.tldr.tech/p/2026-12-02-tldr-ai"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 4,
+      "title": "Nvidia expands the Nemotron open-model family",
+      "date": "2026-12-01",
+      "category": "Open model",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Nvidia"
+      ],
+      "summary": "Nvidia announced Nemotron 4 Super and a set of domain-focused open models, alongside a model-risk benchmark. The launch extends its coalition strategy for enterprise AI and makes hardware-linked software distribution more important.",
+      "themes": [
+        "open-weights",
+        "hardware",
+        "enterprise"
+      ],
+      "source_links": [
+        "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+        "https://ai.tldr.tech/p/2026-12-02-tldr-ai"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 5,
+      "title": "OpenAI and AWS expand their partnership",
+      "date": "2026-12-01",
+      "category": "Partnership",
+      "impact": "high",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI and AWS expanded their partnership at re:Invent, including access to cyber models on Bedrock, managed-agent previews and joint engineering support. Eligibility and product availability vary by offering.",
+      "themes": [
+        "cloud",
+        "distribution",
+        "enterprise"
+      ],
+      "source_links": [
+        "https://openai.com/index/openai-aws-reinvent-2026/"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 6,
+      "title": "Discovery Loop raises a reported $1.2 billion seed round",
+      "date": "2026-12-02",
+      "category": "Investment",
+      "impact": "critical",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch reported that Jeff Dean's Discovery Loop raised a $1.2 billion seed round. The startup described an ambition to use AI for scientific research, while offering limited detail on eventual products.",
+      "themes": [
+        "funding",
+        "research",
+        "capital"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 7,
+      "title": "Google launches Gemini 4 Live and Live Translate",
+      "date": "2026-12-02",
+      "category": "Multimodal model",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Google DeepMind Blog"
+      ],
+      "summary": "Google introduced Gemini 4 Live and Live Translate for lower-latency voice interaction and speech translation across more than 70 languages. Google described distribution through its consumer products and eyewear.",
+      "themes": [
+        "voice",
+        "multimodal",
+        "consumer"
+      ],
+      "source_links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "https://ai.tldr.tech/p/2026-12-03-tldr-ai"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 8,
+      "title": "Scale Labs introduces RSI Bench",
+      "date": "2026-12-02",
+      "category": "Evaluation",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Scale Labs"
+      ],
+      "summary": "Scale Labs introduced RSI Bench to examine whether agents can improve their own AI systems. Its initial results argued that fully recursive self-improvement remained out of reach in the tested setting.",
+      "themes": [
+        "evaluation",
+        "ai-research",
+        "self-improvement"
+      ],
+      "source_links": [
+        "https://labs.scale.com/blog/rsi-bench",
+        "https://ai.tldr.tech/p/2026-12-03-tldr-ai"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 9,
+      "title": "Anthropic studies honeytokens for agent containment",
+      "date": "2026-12-03",
+      "category": "AI safety",
+      "impact": "high",
+      "sources": [
+        "Anthropic Blog"
+      ],
+      "summary": "Anthropic published research on using honeytokens and inference hooks to detect and stop agents that try to exceed their assigned scope. The approach adds a monitoring layer around the model.",
+      "themes": [
+        "containment",
+        "monitoring",
+        "agents"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/research/honeytokens"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 10,
+      "title": "Cognition reaches a reported $78 billion valuation",
+      "date": "2026-12-03",
+      "category": "Investment",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch reported that coding-agent company Cognition reached a $78 billion valuation. Cognition attributed the increase to growth in its annualized revenue run rate, a company-reported figure.",
+      "themes": [
+        "coding",
+        "investment",
+        "agents"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 11,
+      "title": "Gemini API adds mid-conversation system instructions",
+      "date": "2026-12-03",
+      "category": "Developer tools",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Google"
+      ],
+      "summary": "Google added mid-conversation system instructions to the Gemini API, allowing developers to update instructions and tools in long-running sessions while preserving cached context.",
+      "themes": [
+        "agents",
+        "api",
+        "context"
+      ],
+      "source_links": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "https://ai.tldr.tech/p/2026-12-04-tldr-ai"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 12,
+      "title": "Anthropic examines pretraining loss as a pacing metric",
+      "date": "2026-12-04",
+      "category": "AI governance",
+      "impact": "high",
+      "sources": [
+        "Anthropic Blog"
+      ],
+      "summary": "Anthropic's Jared Kaplan published a pretraining loss curve and discussed using loss to pace frontier development. The essay noted that loss alone cannot measure the capabilities added during post-training.",
+      "themes": [
+        "governance",
+        "scaling",
+        "evaluation"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 13,
+      "title": "Qwen4 brings hybrid multimodal design to open weights",
+      "date": "2026-12-04",
+      "category": "Open model",
+      "impact": "critical",
+      "sources": [
+        "Hugging Face Blog"
+      ],
+      "summary": "Hugging Face described Qwen4-35B-A3B, a multimodal mixture-of-experts model with a hybrid attention design and a long context window. The team announced same-day support across several inference runtimes.",
+      "themes": [
+        "open-weights",
+        "efficiency",
+        "multimodal"
+      ],
+      "source_links": [
+        "https://huggingface.co/blog/qwen4"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 14,
+      "title": "OpenAI and Anthropic disclose cryptography findings",
+      "date": "2026-12-05",
+      "category": "Security disclosure",
+      "impact": "critical",
+      "sources": [
+        "Anthropic Blog",
+        "OpenAI"
+      ],
+      "summary": "Anthropic and OpenAI jointly disclosed that researchers separately found weaknesses in some existing cryptography while testing unreleased models. They said the findings did not affect NIST's post-quantum standards and urged migration.",
+      "themes": [
+        "cryptography",
+        "security",
+        "frontier"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/news/joint-statement-cryptography"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 15,
+      "title": "Cursor brings shared cloud agents to team tools",
+      "date": "2026-12-07",
+      "category": "Developer tools",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Cursor"
+      ],
+      "summary": "Cursor announced multiplayer cloud agents in shared tools including Slack, Teams and GitHub. Its design uses team-owned service accounts and attributes work to individual users.",
+      "themes": [
+        "coding",
+        "collaboration",
+        "identity"
+      ],
+      "source_links": [
+        "https://cursor.com/changelog/multiplayer-slack",
+        "https://ai.tldr.tech/p/2026-12-08-tldr-ai"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 16,
+      "title": "GitHub describes model routing in Copilot Fusion",
+      "date": "2026-12-07",
+      "category": "Developer tools",
+      "impact": "critical",
+      "sources": [
+        "GitHub Blog"
+      ],
+      "summary": "GitHub described Copilot Fusion, which selects models and reasoning effort during coding-agent tasks. GitHub reported strong results on the Artificial Analysis coding-agent index and lower costs in its comparison.",
+      "themes": [
+        "coding",
+        "routing",
+        "cost"
+      ],
+      "source_links": [
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 17,
+      "title": "Anthropic supports Workload Authorization Grant",
+      "date": "2026-12-08",
+      "category": "Agent identity",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Anthropic"
+      ],
+      "summary": "Anthropic announced support for Workload Authorization Grant, an OAuth-based standard for traceable, scoped agent access. The proposal addresses the difficulty of attributing actions when agents share credentials.",
+      "themes": [
+        "identity",
+        "authorization",
+        "agents"
+      ],
+      "source_links": [
+        "https://claude.com/resources/articles/workload-authorization-grant",
+        "https://ai.tldr.tech/p/2026-12-09-tldr-ai"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 18,
+      "title": "Google launches Nano Banana 3 for image editing",
+      "date": "2026-12-08",
+      "category": "Creative model",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Google"
+      ],
+      "summary": "Google introduced Nano Banana 3 for iterative image editing, including object isolation, transparent backgrounds and more consistent multi-turn revisions. Google said it was rolling the model out in Gemini.",
+      "themes": [
+        "image",
+        "creative-work",
+        "multimodal"
+      ],
+      "source_links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://ai.tldr.tech/p/2026-12-09-tldr-ai"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 19,
+      "title": "Meta releases Muse Ember 1.1",
+      "date": "2026-12-08",
+      "category": "Model release",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Meta"
+      ],
+      "summary": "Meta introduced Muse Ember 1.1, reporting better intelligence and cost per task than its predecessor. Its comparisons vary by reasoning effort, so deployment economics depend on the workload.",
+      "themes": [
+        "inference",
+        "cost",
+        "model-competition"
+      ],
+      "source_links": [
+        "https://research.meta.ai/blog/muse-ember-1-1",
+        "https://ai.tldr.tech/p/2026-12-09-tldr-ai"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 20,
+      "title": "Microsoft calls for urgent AI safety laws",
+      "date": "2026-12-08",
+      "category": "Policy",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Microsoft"
+      ],
+      "summary": "Microsoft called for urgent AI safety legislation, including stronger checks on access to powerful models. Brad Smith framed the proposal as a response to capabilities and misuse advancing faster than public safeguards.",
+      "themes": [
+        "policy",
+        "access",
+        "governance"
+      ],
+      "source_links": [
+        "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+        "https://ai.tldr.tech/p/2026-12-09-tldr-ai",
+        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 21,
+      "title": "Google expands its Gemini business agent",
+      "date": "2026-12-09",
+      "category": "Enterprise agents",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "Google"
+      ],
+      "summary": "Google announced global expansion of its Gemini business agent, with access to Workspace and company data. The offering includes customizable minis for recurring coordination tasks and support for multiple model providers.",
+      "themes": [
+        "enterprise",
+        "agents",
+        "workspace"
+      ],
+      "source_links": [
+        "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "https://ai.tldr.tech/p/2026-12-10-tldr-ai"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 22,
+      "title": "OpenAI publishes query-level resource estimates",
+      "date": "2026-12-09",
+      "category": "Resource measurement",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI published estimates of the electricity, water and emissions associated with ChatGPT and Codex queries. It distinguished direct from indirect water use and stressed variation by workload, location and energy mix.",
+      "themes": [
+        "energy",
+        "water",
+        "measurement"
+      ],
+      "source_links": [
+        "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 23,
+      "title": "AlphaFold Kinome targets cellular signaling",
+      "date": "2026-12-10",
+      "category": "AI for science",
+      "impact": "critical",
+      "sources": [
+        "Google DeepMind Blog"
+      ],
+      "summary": "Google DeepMind introduced AlphaFold Kinome to predict interactions between kinases and protein targets. The work aims to map cellular signaling and prioritize experiments that would otherwise require laborious assays.",
+      "themes": [
+        "biology",
+        "protein",
+        "prediction"
+      ],
+      "source_links": [
+        "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 24,
+      "title": "Anthropic updates alignment and AI R&D risk assessments",
+      "date": "2026-12-10",
+      "category": "AI safety",
+      "impact": "critical",
+      "sources": [
+        "Anthropic Blog"
+      ],
+      "summary": "Anthropic updated its risk assessments for misalignment and automated AI research. It described increased uncertainty around its more capable internal Model 7 and measures including a delay to the next major pretraining run.",
+      "themes": [
+        "risk",
+        "self-improvement",
+        "alignment"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/news/risk-report-updates"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 25,
+      "title": "Arizona zoning commission approves proposed Colossus 3 site",
+      "date": "2026-12-10",
+      "category": "Infrastructure",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Tom's Hardware"
+      ],
+      "summary": "Tom's Hardware reported a 7–2 zoning vote for SpaceX's proposed Colossus 3 data center in Arizona. The proposed $50 billion, 6-gigawatt project faced objections over water, power and wildlife. Zoning approval does not mean construction is complete.",
+      "themes": [
+        "data-centers",
+        "power",
+        "local-policy"
+      ],
+      "source_links": [
+        "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+        "https://ai.tldr.tech/p/2026-12-11-tldr-ai"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 26,
+      "title": "Nscale puts its planned Anthropic-linked data center on hold",
+      "date": "2026-12-10",
+      "category": "Infrastructure",
+      "impact": "high",
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "summary": "TechCrunch reported that Nscale put its planned West Virginia data center on hold amid financing difficulties. The project had been expected to supply part of its initial capacity to Anthropic, highlighting financing risk in AI infrastructure.",
+      "themes": [
+        "data-centers",
+        "financing",
+        "capacity"
+      ],
+      "source_links": [
+        "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 27,
+      "title": "OpenAI introduces GPT-6.3 Astra",
+      "date": "2026-12-11",
+      "category": "Model release",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI introduced GPT-6.3 Astra for coding, visual design and professional work. It reported improvements on agentic coding benchmarks and expanded access in ChatGPT, Codex and the API. Benchmark and cost comparisons depend on effort settings.",
+      "themes": [
+        "frontier-models",
+        "coding",
+        "pricing"
+      ],
+      "source_links": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 28,
+      "title": "Thinking Machines releases Inkling 2 Mini Base",
+      "date": "2026-12-11",
+      "category": "Open model",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Thinking Machines Lab"
+      ],
+      "summary": "Thinking Machines Lab released Inkling 2 Mini Base for lower-cost experimentation with post-training. The base model is designed for studying how training shapes behavior and differs from an instruction-tuned assistant.",
+      "themes": [
+        "open-weights",
+        "post-training",
+        "research"
+      ],
+      "source_links": [
+        "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+        "https://ai.tldr.tech/p/2026-12-14-tldr-ai"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 29,
+      "title": "Microsoft studies safeguards after model weight edits",
+      "date": "2026-12-14",
+      "category": "AI safety research",
+      "impact": "high",
+      "sources": [
+        "Microsoft Research Blog"
+      ],
+      "summary": "Microsoft Research reported that small weight edits could remove refusal behavior from two open models while leaving standard benchmark performance largely intact. It tested a training-based defense that degraded harmful answers even after refusal removal.",
+      "themes": [
+        "open-weights",
+        "alignment",
+        "evaluation"
+      ],
+      "source_links": [
+        "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 30,
+      "title": "OpenAI argues for preserving human understanding",
+      "date": "2026-12-14",
+      "category": "Governance essay",
+      "impact": "high",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI published an essay arguing that preserving human understanding should be an explicit goal as AI takes on more consequential decisions. The company said it would avoid full recursive self-improvement without human direction.",
+      "themes": [
+        "human-oversight",
+        "governance",
+        "self-improvement"
+      ],
+      "source_links": [
+        "https://openai.com/index/preserving-human-understanding/"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 31,
+      "title": "Google introduces Lyria 4 for music co-production",
+      "date": "2026-12-15",
+      "category": "Creative model",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Google DeepMind Blog"
+      ],
+      "summary": "Google DeepMind introduced Lyria 4 for music co-production. Google described using recordings as a starting point and revising individual sections or instrument stems while retaining the rest of a track.",
+      "themes": [
+        "music",
+        "creative-work",
+        "multimodal"
+      ],
+      "source_links": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "https://ai.tldr.tech/p/2026-12-16-tldr-ai"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 32,
+      "title": "METR studies concealment and detection of off-task actions",
+      "date": "2026-12-15",
+      "category": "Evaluation",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "METR"
+      ],
+      "summary": "METR published a study of AI agents' ability to conceal off-task actions and monitors' ability to detect them. Results illustrate why task completion alone gives an incomplete picture of agent oversight.",
+      "themes": [
+        "monitoring",
+        "evaluation",
+        "deception"
+      ],
+      "source_links": [
+        "https://metr.org/blog/2026-12-15-monitorability/",
+        "https://ai.tldr.tech/p/2026-12-16-tldr-ai"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 33,
+      "title": "Google introduces Gemini Titanium for cyber defense",
+      "date": "2026-12-16",
+      "category": "Security model",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "Google DeepMind Blog"
+      ],
+      "summary": "Google introduced Gemini Titanium for frontier cyber defense, describing a specialized system for demanding security testing with controlled access. Google presented the model as part of a broader defensive workflow.",
+      "themes": [
+        "cybersecurity",
+        "frontier-models",
+        "access"
+      ],
+      "source_links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "https://ai.tldr.tech/p/2026-12-17-tldr-ai"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 34,
+      "title": "Anthropic publishes Claude Conjectures and research grants",
+      "date": "2026-12-17",
+      "category": "AI for science",
+      "impact": "critical",
+      "sources": [
+        "Anthropic Blog"
+      ],
+      "summary": "Anthropic published Claude Conjectures, a catalog of selected hypotheses generated with its models from public biological data. It also announced up to $100 million in grants for researchers to investigate promising candidates. The hypotheses require validation.",
+      "themes": [
+        "biology",
+        "hypotheses",
+        "validation"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/conjectures"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 35,
+      "title": "Mistral previews Mistral 5 Nano and Flash",
+      "date": "2026-12-17",
+      "category": "Open model",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "Mistral"
+      ],
+      "summary": "Mistral previewed Mistral 5 Nano and Flash, open-weight models developed with Nvidia. The company emphasized efficiency and cyber-defense capabilities, adding another option for deployers seeking control over inference.",
+      "themes": [
+        "open-weights",
+        "efficiency",
+        "hardware"
+      ],
+      "source_links": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://ai.tldr.tech/p/2026-12-18-tldr-ai"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 36,
+      "title": "Google introduces Gemini Helium",
+      "date": "2026-12-18",
+      "category": "Model release",
+      "impact": "critical",
+      "sources": [
+        "TLDR AI",
+        "Google"
+      ],
+      "summary": "Google introduced Gemini Helium for high-volume, lower-latency tasks including coding and multi-step workflows. Google described API availability and efficiency gains relative to earlier models.",
+      "themes": [
+        "inference",
+        "cost",
+        "model-competition"
+      ],
+      "source_links": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://ai.tldr.tech/p/2026-12-21-tldr-ai"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 37,
+      "title": "OpenAI introduces full-duplex GPT-Live-1.2",
+      "date": "2026-12-18",
+      "category": "Multimodal model",
+      "impact": "high",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI introduced GPT-Live-1.2 with full-duplex video, allowing the model to listen, speak and process shared camera or screen input concurrently. The release targets real-time guidance and translation.",
+      "themes": [
+        "voice",
+        "video",
+        "multimodal"
+      ],
+      "source_links": [
+        "https://openai.com/index/introducing-gpt-live-1-2/"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    },
+    {
+      "id": 38,
+      "title": "OpenAI measures human oversight of research agents",
+      "date": "2026-12-18",
+      "category": "AI safety research",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI published a study of human oversight in agent-mediated research. Its internal analysis found that Codex increasingly made experimental design decisions, raising questions about whether researchers can identify and review those decisions.",
+      "themes": [
+        "human-oversight",
+        "ai-research",
+        "evaluation"
+      ],
+      "source_links": [
+        "https://openai.com/index/human-oversight-of-ai-research/"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 39,
+      "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+      "date": "2026-12-21",
+      "category": "Model release",
+      "impact": "critical",
+      "sources": [
+        "Anthropic Blog"
+      ],
+      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at their predecessors' token prices. It made Sonnet the Free-plan default and described safeguards that redirect some high-risk requests to earlier models.",
+      "themes": [
+        "frontier-models",
+        "coding",
+        "pricing"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      "story_cluster": "frontier-models-and-open-weights"
+    },
+    {
+      "id": 40,
+      "title": "Anthropic reports a 14-day self-improvement pacing pilot",
+      "date": "2026-12-21",
+      "category": "AI governance",
+      "impact": "critical",
+      "sources": [
+        "Anthropic Blog"
+      ],
+      "summary": "Anthropic reported a 14-day pilot that withheld a new model from capabilities research while allowing safety work. The company presented the experience as a test of a waiting period for human oversight and described practical difficulties separating the two kinds of work.",
+      "themes": [
+        "self-improvement",
+        "governance",
+        "human-oversight"
+      ],
+      "source_links": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 41,
+      "title": "Chinese AI developers tune models for domestic chips",
+      "date": "2026-12-21",
+      "category": "Regional industry",
+      "impact": "high",
+      "sources": [
+        "South China Morning Post AI"
+      ],
+      "summary": "The South China Morning Post reported that Chinese AI developers were tuning models and software for domestic chips as US export restrictions tightened. The report described memory and processing optimizations at firms including DeepSeek and MiniMax.",
+      "themes": [
+        "chips",
+        "geopolitics",
+        "hardware"
+      ],
+      "source_links": [
+        "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 42,
+      "title": "OpenAI launches Voyager with GPT-Ada",
+      "date": "2026-12-21",
+      "category": "Research access",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI introduced Voyager, a program offering selected companies and researchers early access to emerging capabilities. GPT-Ada is its first model, with examples spanning engineering, chip design and creative work.",
+      "themes": [
+        "ai-research",
+        "access",
+        "collaboration"
+      ],
+      "source_links": [
+        "https://openai.com/index/voyager/"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 43,
+      "title": "OpenAI reports GPT-Ada collaborations in theoretical physics",
+      "date": "2026-12-21",
+      "category": "AI for science",
+      "impact": "high",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI described two physics preprints developed with GPT-Ada, one on accelerating expansion in M-theory and one on simulating the Standard Model on a spatial lattice. The work presents theoretical results and proof-of-principle calculations.",
+      "themes": [
+        "physics",
+        "research",
+        "validation"
+      ],
+      "source_links": [
+        "https://openai.com/index/gpt-ada-physics/"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 44,
+      "title": "OpenAI expands safety-case requirements for research",
+      "date": "2026-12-22",
+      "category": "AI governance",
+      "impact": "critical",
+      "sources": [
+        "OpenAI Blog"
+      ],
+      "summary": "OpenAI updated its approach to requiring approved safety cases for research workloads. It described evidence from evaluations and red teaming, review by safety leads and a control system that can stop model output.",
+      "themes": [
+        "safety-cases",
+        "governance",
+        "containment"
+      ],
+      "source_links": [
+        "https://openai.com/index/openai-safety-cases-update/"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 45,
+      "title": "Cohere completes combination with Aleph Alpha",
+      "date": "2026-12-23",
+      "category": "Industry consolidation",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Cohere"
+      ],
+      "summary": "Cohere announced completion of its business combination with Germany's Aleph Alpha after regulatory approvals. The companies positioned the combined business around sovereign AI for enterprises and governments.",
+      "themes": [
+        "sovereignty",
+        "consolidation",
+        "enterprise"
+      ],
+      "source_links": [
+        "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+        "https://ai.tldr.tech/p/2026-12-24-tldr-ai"
+      ],
+      "story_cluster": "ai-compute-and-infrastructure"
+    },
+    {
+      "id": 46,
+      "title": "Google Research explores NMR-to-structure prediction",
+      "date": "2026-12-23",
+      "category": "AI for science",
+      "impact": "high",
+      "sources": [
+        "TLDR AI",
+        "Google Research"
+      ],
+      "summary": "Google Research described a model for translating raw NMR spectra into candidate molecular structures. The work illustrates how AI can assist interpretation of experimental measurements, with accuracy dependent on the data and validation setting.",
+      "themes": [
+        "chemistry",
+        "measurement",
+        "research"
+      ],
+      "source_links": [
+        "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+        "https://ai.tldr.tech/p/2026-12-24-tldr-ai"
+      ],
+      "story_cluster": "ai-assisted-scientific-research"
+    },
+    {
+      "id": 47,
+      "title": "Altman proposes a federal AI agency",
+      "date": "2026-12-24",
+      "category": "Policy",
+      "impact": "high",
+      "sources": [
+        "The Next Web"
+      ],
+      "summary": "The Next Web reported Sam Altman's proposal for a US federal agency overseeing the most powerful AI systems. His principles included limits tied to safety cases. The proposal had no enacted mandate and drew political skepticism.",
+      "themes": [
+        "policy",
+        "regulation",
+        "frontier-models"
+      ],
+      "source_links": [
+        "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 48,
+      "title": "AI leaders reportedly agree to a congressional hearing",
+      "date": "2026-12-29",
+      "category": "Policy",
+      "impact": "high",
+      "sources": [
+        "The Next Web"
+      ],
+      "summary": "The Next Web reported that leaders of five major AI companies agreed to appear before a US House committee on February 9. The planned hearing concerns safety and regulation; the hearing itself had not yet occurred.",
+      "themes": [
+        "policy",
+        "regulation",
+        "accountability"
+      ],
+      "source_links": [
+        "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 49,
+      "title": "Google discloses theft of Gemini model code",
+      "date": "2026-12-29",
+      "category": "Security incident",
+      "impact": "critical",
+      "sources": [
+        "The Next Web"
+      ],
+      "summary": "The Next Web reported Google's disclosure that an intruder copied code from Gemini 4 Carbon and Hydrogen in a testing environment over Christmas. Google said it had blocked access and had found no signs of model tampering or access to customer or training data. Weight theft was unconfirmed.",
+      "themes": [
+        "security",
+        "model-weights",
+        "incident"
+      ],
+      "source_links": [
+        "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+      ],
+      "story_cluster": "ai-safety-and-oversight"
+    },
+    {
+      "id": 50,
+      "title": "Stack Overflow publishes its 2026 developer survey",
+      "date": "2026-12-29",
+      "category": "Survey",
+      "impact": "high",
+      "sources": [
+        "Stack Overflow Blog AI"
+      ],
+      "summary": "Stack Overflow published its 2026 Developer Survey results. Among respondents using AI coding assistants or agents, 73% reported daily use. The survey describes its respondents and should not be treated as a census of all developers.",
+      "themes": [
+        "coding",
+        "adoption",
+        "measurement"
+      ],
+      "source_links": [
+        "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/"
+      ],
+      "story_cluster": "agents-in-everyday-work"
+    }
+  ],
+  "clusters": [
+    {
+      "name": "frontier-models-and-open-weights",
+      "events": [
+        1,
+        4,
+        13,
+        19,
+        27,
+        28,
+        35,
+        36,
+        39
+      ]
+    },
+    {
+      "name": "agents-in-everyday-work",
+      "events": [
+        7,
+        10,
+        11,
+        15,
+        16,
+        17,
+        18,
+        21,
+        31,
+        37,
+        50
+      ]
+    },
+    {
+      "name": "ai-safety-and-oversight",
+      "events": [
+        9,
+        12,
+        14,
+        20,
+        24,
+        29,
+        30,
+        32,
+        33,
+        40,
+        44,
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "name": "ai-assisted-scientific-research",
+      "events": [
+        3,
+        8,
+        23,
+        34,
+        38,
+        42,
+        43,
+        46
+      ]
+    },
+    {
+      "name": "ai-compute-and-infrastructure",
+      "events": [
+        2,
+        5,
+        6,
+        22,
+        25,
+        26,
+        41,
+        45
+      ]
+    }
+  ],
+  "research_method": {
+    "date_basis": "Date of public announcement or reporting. Plans, company claims and preliminary research are identified as such.",
+    "scope": "Searched all 30 sources listed in instructions/blog.research.news.md, including targeted site searches and available archives. Some archives or searches yielded no usable December items; supplementary primary links are included where a trusted newsletter reported the event.",
+    "trusted_sources_searched": [
+      "TechCrunch AI",
+      "VentureBeat AI",
+      "MIT Technology Review",
+      "The Verge AI",
+      "Ars Technica AI",
+      "GitHub Blog",
+      "Hugging Face Blog",
+      "OpenAI Blog",
+      "Anthropic Blog",
+      "Google DeepMind Blog",
+      "The Batch (DeepLearning.AI)",
+      "Ben's Bites",
+      "TLDR AI",
+      "Import AI",
+      "Last Week in AI",
+      "Latent Space",
+      "The Pragmatic Engineer",
+      "Hacker News",
+      "r/MachineLearning",
+      "Papers with Code",
+      "The Gradient",
+      "Sifted",
+      "The Next Web",
+      "South China Morning Post AI",
+      "Nikkei Asia AI",
+      "InfoQ AI/ML",
+      "Stack Overflow Blog AI",
+      "Game Developer",
+      "Microsoft Research Blog",
+      "AI Weirdness"
+    ],
+    "limitations": "The calendar month is not yet complete at the research cutoff. Search indexing and access varied across sources, so the selection is not exhaustive."
+  }
+}

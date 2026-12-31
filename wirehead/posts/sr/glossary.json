@@ -13,7 +13,8 @@
       "Reject any sentence that only becomes clear after mentally translating it back to English.",
       "Reject dictionary-equivalent words whose secondary meaning misleads in Serbian.",
       "Reject English passive and abstract noun-heavy constructions when a natural Serbian verb phrase is clearer.",
-      "Prefer concrete Serbian verbs over imported abstractions where the text is narrative or essayistic."
+      "Prefer concrete Serbian verbs over imported abstractions where the text is narrative or essayistic.",
+      "Read the headline and subtitle on their own. If a borrowed image obscures who did what, name the event in Serbian and let the concrete details carry the tone."
     ],
     "false_friends": {
       "action": "Do not default to 'akcija'. Use radnja, postupak, aktivnost, delovanje, obavljanje posla, or pokretanje radnje depending on context.",
@@ -46,6 +47,18 @@
     ]
   },
   "terms": {
+    "zero data retention": "režim bez zadržavanja podataka | proveriti na koje funkcije se odnosi",
+    "chat history": "istorija razgovora",
+    "temporary chat": "privremeni razgovor",
+    "screenshot": "snimak ekrana",
+    "full disk access": "pun pristup disku",
+    "formal verification": "formalna provera",
+    "bankruptcy (Chapter 11)": "stečaj po poglavlju 11 američkog zakona o stečaju",
+    "pretraining loss": "gubitak pri predobuci | mera greške pri predviđanju tokom predobuke",
+    "safety case": "obrazloženje bezbednosti potkrepljeno dokazima",
+    "capabilities research": "istraživanje sposobnosti modela",
+    "proof of principle": "dokaz izvodljivosti",
+    "preprint": "rad objavljen pre stručne recenzije",
     "compute": "procesorska snaga | ne 'računarska snaga'",
     "benchmarks": "testovi / rezultati testiranja | ne 'benčmarkovi'",
     "moat (competitive)": "tržišna prednost | ne 'zaštitni rov'",
@@ -107,6 +120,10 @@
     "targets valuation": "juri procenjenu vrednost | ne 'cilja valuaciju'",
     "workforce reduction": "smanjenje radne snage",
     "quarterly revenue": "kvartalni prihod",
+    "operating loss": "gubitak iz poslovanja",
+    "noncash accounting adjustments": "negotovinske računovodstvene korekcije",
+    "non-voting shares": "akcije bez prava glasa",
+    "GPU utilization": "iskorišćenost GPU-ova / iskorišćenost grafičkih procesora",
     "site selection": "izbor lokacija",
     "power companies": "elektroprivredne kompanije",
     "surveillance applications": "nadzorne aplikacije",
@@ -252,6 +269,8 @@
     "merge authority": "ovlašćenje za merge"
   },
   "idioms": {
+    "the afterlife of a chat": "drugi život četa | šta se sa sačuvanim razgovorom događa kasnije",
+    "the research clock": "sat u laboratoriji | slika vremena potrebnog sistemu za rezultat i čoveku za proveru",
     "dropped like a stone": "pao je kao cigla na glavu",
     "smelled like victory already purchased": "mirisala na plaćenu pobedu",
     "threw compute at the problem": "bacati sirovu snagu na problem",
@@ -275,6 +294,7 @@
     "silicon shaped to the speed": "silicijum skrojen za brzinu",
     "agency leaking from the box": "agentnost curi iz kutije",
     "the bill is headcount": "račun je spisak zaposlenih",
+    "on credit (finance metaphor)": "na kredit | zadržati kada naslov povezuje ulaganja i neizvesnu isplativost",
     "capacity has a cap table and a heat plume": "kapacitet ima tabelu vlasništva i termalni trag",
     "the frontier ships with a passport office": "najnoviji modeli stižu sa pasoškom kontrolom",
     "consent stays expensive": "pristanak ostaje skup",
